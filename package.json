@@ -1,0 +1,13 @@
+{
+  "name": "curveforge-static",
+  "version": "1.0.0",
+  "description": "CurveLab static export with Vercel Speed Insights",
+  "type": "module",
+  "scripts": {
+    "postinstall": "echo 'Dependencies installed'"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.1.0"
+  },
+  "private": true
+}
